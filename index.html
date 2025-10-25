@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cifrado César</title>
+    <link rel="stylesheet" href="diseño.css"> <!-aqui esta conectado el archivo css-!>
+    <script src="cadena.js"></script> <!--aqui encriptamos el codigo java-->
+</head>
+<body>
+    <!--aqui esta el cuadro de texto en donde esta la historia-->
+<div class="historia">
+    <h1>CIFRADO CESAR</h1>
+    <H3>El gobernante romano Julio César (100 a. C. -  44 a. C.) utilizó un cifrado muy simple para la comunicación secreta. Sustituyó cada letra del alfabeto con una letra tres posiciones más adelante. Más tarde, cualquier cifrado que utilizara este concepto de «desplazamiento» para la creación de un alfabeto cifrado, se denominó cifrado César.</H3>
+</div>
+<!--aqui esta el cuadro donde esta toda la magia xdddd-->
+    <div class="CIFRADOR">
+        <h2>EMPIEZA A ESCRIBIR MENSAJES SECRETOS</h2>
+    <!--de aqui se va el texto para el algoritmo jajja-->
+        <label for="texto">Ingrese el texto:</label>
+        <textarea id="texto" placeholder="Escriba su texto aquí"></textarea>
+    <!--aqui recibe el numero de desplazamiento-->
+        <label for="desplazamiento">Desplazamiento:</label>
+        <input type="number" id="desplazamiento" value="0">
+    <!--aqui recibe la instruccion o desicion del usuario-->
+        <div class="buttons">
+            <button onclick="cifrar()">Cifrar</button>
+            <button onclick="descifrar()">Descifrar</button>
+        </div>
+    <!--aqui manda el resultado procesado por el algoritmo-->
+        <h2>Resultado:</h2>
+        <p id="resultado"></p>
+    </div>
+</body>
+</html>
